@@ -1,43 +1,44 @@
-# 🎮 Family Feud Interactive Game Board & Navshakti 2026 Question Bank
+# Family Feud Game Board (Navshakti 2026)
 
-An interactive, broadcast-style **Family Feud Game Board** web application built with modern web technologies, dynamic audio synthesizers / sound effects, real-time strike tracking, and comprehensive round question banks designed for live college events, festivals, and competitions (Navshakti 2026).
+Interactive web game board and host console prepared for the live **Navshakti 2026** college event, paired with a curated multi-round question bank.
 
----
+> **Attribution note:** Built as an event-execution tool with assisted prototyping. My focus was event readiness, question-bank curation, host workflow usability, and projector readability.
 
-## ✨ Features
+## What It Supports
 
-- **Dynamic Interactive Board**: Authentic game-show style card flipping animations, score tallying, and strike counters (X, XX, XXX).
-- **Sound Effects Engine**: Web Audio API sound synthesis and SFX for correct reveals, buzzer strikes, round wins, and timer countdowns.
-- **Navshakti 2026 Question Bank**: Embedded multi-round trivia question banks spanning engineering, college life, pop culture, and sports with top survey answers.
-- **Host / Admin Controls**: Built-in control console to award points, reveal answers individually or all at once, assign strikes, and switch rounds.
-- **Responsive Layout**: Designed for projectors, large displays, laptops, and mobile screens.
+- **Live board view:** Answer reveals, score tallying, and strike tracking (`X`, `XX`, `XXX`) sized for projectors and large displays.
+- **Host controls:** Reveal individual or all answers, assign strikes, award round points, and advance rounds.
+- **Browser-based audio:** Built-in Web Audio API cues (no external audio files required during the event).
+- **Question bank:** Structured trivia rounds covering engineering, college life, pop culture, and sports under `docs/`.
 
----
+## Repository Structure
 
-## 🚀 Getting Started
+```text
+family-feud-board/
+├── docs/
+│   ├── navshakti-2026-question-bank.html
+│   └── navshakti-2026-question-bank.md
+├── public/            Static icons
+├── src/
+│   ├── main.js
+│   ├── questionsData.js
+│   ├── soundEngine.js
+│   ├── stateManager.js
+│   └── style.css
+├── index.html
+└── package.json
+```
 
-### Prerequisites
-- Node.js (v18 or higher)
-- npm or yarn
-
-### Installation & Run
+## Local Setup (Reference)
 
 ```bash
-# Install dependencies
 npm install
-
-# Start development server
 npm run dev
 ```
 
-Visit `http://localhost:5173` to launch the game board.
-
----
-
-## 🛠️ Build for Production
+For production preview/build:
 
 ```bash
 npm run build
+npm run preview
 ```
-
-The output will be generated in the `dist/` directory, ready for deployment on Vercel, Netlify, or GitHub Pages.
