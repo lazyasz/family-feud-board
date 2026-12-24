@@ -2,7 +2,7 @@
 
 Interactive web game board and host console prepared for the live **Navshakti 2026** college event, paired with a curated multi-round question bank.
 
-> **Attribution note:** Built as an event-execution tool with assisted prototyping. My focus was event readiness, question-bank curation, host workflow usability, and projector readability.
+> **Focus:** Event readiness, question-bank curation, host workflow usability, and projector readability for the live college event.
 
 ## What It Supports
 
